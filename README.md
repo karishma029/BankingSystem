@@ -240,5 +240,7 @@ During this project I gained practical experience in:
 
 ### ⭐ If you like this project, don't forget to give it a Star!
 
-**Thank you for visiting my repository ❤️**
+
+
+
 
